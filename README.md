@@ -31,13 +31,19 @@ Works with messages in any language. Keywords for English, Indonesian and Arabic
 
 ## Install
 
-You need [Claude Code](https://claude.com/claude-code) and Python 3.9+, on a computer that is usually on.
+Copy this and send it to [Claude Code](https://claude.com/claude-code):
 
-1. Download `whatsapp-assistant.skill` from the [latest release](../../releases/latest).
-2. Send the file to Claude Code and say: **"Add this skill."** Or copy the [`whatsapp-assistant`](whatsapp-assistant) folder into `~/.claude/skills/`.
-3. Say: **"Connect my WhatsApp."** Claude guides you through it once, about 15 minutes. You scan the code with your phone yourself.
+```
+Add this skill: https://github.com/aplis101/whatsapp-assistant
+```
+
+Then say: **"Connect my WhatsApp."** Claude guides you through it once, about 15 minutes. You scan the code with your phone yourself.
 
 Want to try it first? Say: **"Show me the WhatsApp assistant demo."** It uses invented messages and does not need your phone.
+
+You need Python 3.9+ and a computer that is usually on.
+
+<sub>For Claude: the skill is the [`whatsapp-assistant`](whatsapp-assistant) folder of this repository. Copy that folder to `~/.claude/skills/whatsapp-assistant`. It works only where Claude can run commands on your computer.</sub>
 
 ## How it works
 
